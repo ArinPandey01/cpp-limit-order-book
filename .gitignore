@@ -1,0 +1,15 @@
+# Build directories
+build/
+bin/
+lib/
+
+# IDE settings
+.vscode/
+.idea/
+.DS_Store
+
+# Compiled Binaries
+simulate
+*.o
+*.out
+*.exe
